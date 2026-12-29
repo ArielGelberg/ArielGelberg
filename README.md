@@ -2,7 +2,7 @@
 
 **I turn manual work into software.**
 
-Founding engineer at [A.Tax](https://github.com/a-tax). I also run [Ariel Software](https://arielgsoftware.com), building AI agents, automations and full-stack systems for businesses.
+I run [Ariel Software](https://arielgsoftware.com), building AI agents, automations and full-stack systems for businesses.
 
 ### Stack
 ![TypeScript](https://img.shields.io/badge/TypeScript-111?style=flat-square&logo=typescript)
